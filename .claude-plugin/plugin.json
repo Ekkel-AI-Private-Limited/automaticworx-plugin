@@ -1,0 +1,12 @@
+{
+  "name": "automaticworx",
+  "displayName": "AutomatiCworX",
+  "version": "0.1.0",
+  "description": "Manage AutomatiCworX agents, flows, OpenUI widgets, and conversations from Claude.",
+  "author": {
+    "name": "Ekkel AI",
+    "email": "ahsan@ekkel.ai"
+  },
+  "homepage": "https://app.automaticworx.com",
+  "repository": "https://github.com/Ekkel-AI-Private-Limited/automaticworx-plugin"
+}

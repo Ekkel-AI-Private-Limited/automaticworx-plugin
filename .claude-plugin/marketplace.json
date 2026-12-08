@@ -1,0 +1,12 @@
+{
+  "name": "automaticworx",
+  "owner": {
+    "name": "Ekkel AI"
+  },
+  "plugins": [
+    {
+      "name": "automaticworx",
+      "source": "./"
+    }
+  ]
+}
