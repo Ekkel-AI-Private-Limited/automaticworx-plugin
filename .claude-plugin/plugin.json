@@ -9,5 +9,7 @@
   },
   "homepage": "https://app.automaticworx.com",
   "repository": "https://github.com/Ekkel-AI-Private-Limited/automaticworx-plugin",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://automaticworx.com/docs/claude-plugin",
+  "privacyPolicyUrl": "https://automaticworx.com/privacy-policy"
 }

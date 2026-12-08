@@ -31,8 +31,8 @@ The bundled MCP server connects to `https://app.automaticworx.com/api/v1/mcp`. T
 
 ## Documentation
 
-- [Documentation](docs/index.md)
-- [Privacy policy](PRIVACY.md)
+- [Documentation](https://automaticworx.com/docs/claude-plugin)
+- [Privacy policy](https://automaticworx.com/privacy-policy)
 
 The bundled MCP server connects to `https://app.automaticworx.com/api/v1/mcp` and authenticates with OAuth the first time it is used. You pick the AWX organization during consent.
 
@@ -54,4 +54,4 @@ ahsan@ekkel.ai
 
 ## License
 
-Proprietary. Copyright (c) 2026 Ekkel AI Private Limited. The plugin may not be copied, forked, modified, or redistributed. See [LICENSE](LICENSE).
+Proprietary. Copyright (c) 2026 Ekkel AI F.Z.E. The plugin may not be copied, forked, modified, or redistributed. See [LICENSE](LICENSE).
