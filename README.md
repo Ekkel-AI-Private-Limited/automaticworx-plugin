@@ -23,6 +23,17 @@ claude plugin marketplace add Ekkel-AI-Private-Limited/automaticworx-plugin
 claude plugin install automaticworx@automaticworx
 ```
 
+In Claude on the web or Cowork, install the plugin from the directory once listed, or upload the plugin zip, then connect the bundled AWX connector.
+
+## Authentication
+
+The bundled MCP server connects to `https://app.automaticworx.com/api/v1/mcp`. The first tool call opens AWX OAuth consent: sign in, choose the organization, and approve. Every tool runs with that organization's scope. Revoke the connector in Claude to switch organizations.
+
+## Documentation
+
+- [Documentation](docs/index.md)
+- [Privacy policy](PRIVACY.md)
+
 The bundled MCP server connects to `https://app.automaticworx.com/api/v1/mcp` and authenticates with OAuth the first time it is used. You pick the AWX organization during consent.
 
 ## Skills
