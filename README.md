@@ -54,4 +54,4 @@ ahsan@ekkel.ai
 
 ## License
 
-A license is added before the public release.
+Proprietary. Copyright (c) 2026 Ekkel AI Private Limited. The plugin may not be copied, forked, modified, or redistributed. See [LICENSE](LICENSE).
